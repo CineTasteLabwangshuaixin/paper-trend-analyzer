@@ -1,0 +1,23 @@
+# 教师发放的实训材料和离线镜像，不属于本组项目源码
+/00_大数据综合工程项目实训_总说明_学生版.docx
+/05_科研论文采集与学术趋势分析系统_项目建议书.docx
+/02_Docker实训环境_Windows离线版/
+
+# 密钥与本机环境
+.env
+.venv/
+venv/
+
+# 原始 Range 字节和完整 JSONL 体积大，只留在本地
+/data/raw/
+/data/jsonl/
+
+# Python 与模型产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/model/artifacts/
+
+# 系统杂项
+Thumbs.db
+Desktop.ini

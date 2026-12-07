@@ -1,0 +1,53 @@
+{
+  "stage": "阶段一数据源预跑",
+  "label": "在线 Range 预跑，不是正式采集验收，也不是整对象下载",
+  "requested_at": "2026-12-07T09:16:26+08:00",
+  "bucket": "openalex",
+  "object_key": "data/jsonl/works/updated_date=2026-10-01/part_0000.gz",
+  "object_url": "https://openalex.s3.amazonaws.com/data/jsonl/works/updated_date=2026-10-01/part_0000.gz",
+  "final_url": "https://openalex.s3.amazonaws.com/data/jsonl/works/updated_date=2026-10-01/part_0000.gz",
+  "range": "bytes=0-8388607",
+  "http_status": 206,
+  "content_range": "bytes 0-8388607/583376950",
+  "content_range_matches_request": true,
+  "content_length": "8388608",
+  "etag": "\"e05eae89cc9bcd40cfe25ae71971b365-9\"",
+  "bytes_received": 8388608,
+  "expected_bytes": 8388608,
+  "sha256": "12c541206ae41bf2e4dae2586b480ef9ee5d89cfa130d71a1082e765a24f50a2",
+  "gzip_magic": true,
+  "parsed_complete_json_lines": 3822,
+  "json_decode_errors": 0,
+  "incomplete_tail_lines": 1,
+  "gzip_crc": "未校验。Range 前缀没有完整 gzip 尾部，不能宣称 CRC 通过。",
+  "raw_bin": "data/raw/openalex_works_updated_date_2026-10-01_part_0000_bytes_0-8388607.bin",
+  "jsonl": "data/jsonl/openalex_works_updated_date_2026-10-01_part_0000_bytes_0-8388607.jsonl",
+  "preview_jsonl": "data/sample/preview_records.jsonl",
+  "summary": {
+    "unique_work_ids": 3822,
+    "duplicate_work_ids": 0,
+    "valid_unique_works": 3732,
+    "nonempty_unique_dois": 3018,
+    "missing_among_identified_works": {
+      "title": 2,
+      "publication_date": 88
+    },
+    "publication_year_min": 1835,
+    "publication_year_max": 2026,
+    "english_six_field_candidates_in_this_prefix": 1977,
+    "english_six_field_counts": {
+      "31:Physics and Astronomy": 283,
+      "33:Social Sciences": 295,
+      "13:Biochemistry, Genetics and Molecular Biology": 189,
+      "22:Engineering": 429,
+      "27:Medicine": 602,
+      "25:Materials Science": 179
+    },
+    "english_six_field_time_split_in_this_prefix": {
+      "test_2020_onward": 408,
+      "valid_2011_2019": 390,
+      "train_before_2011": 1179
+    }
+  },
+  "error": ""
+}

@@ -1,0 +1,14 @@
+# 阶段一只需要 Requests，用于 OpenAlex 匿名 HTTP Range 预跑。
+requests==2.32.3
+
+# 后续阶段再安装，版本与课程 Docker 环境对齐：
+# PyMySQL[rsa]==1.1.1
+# cryptography==44.0.0
+# kafka-python==2.0.2
+# beautifulsoup4==4.12.3
+# pandas==2.2.3
+# numpy==1.26.4
+# scikit-learn==1.6.0
+# fastapi==0.115.6
+# pydantic==2.10.4
+# uvicorn==0.34.0
