@@ -1,7 +1,7 @@
-"""阶段一数据源预跑：对 OpenAlex works 快照做一次受控 HTTP Range 请求。
+"""OpenAlex works 快照采集用的解析函数。
 
-只读取对象开头的连续字节，把响应原样存成 .bin，再用 gzip 流式解压保留完整 JSON 行。
-这不是整对象下载，也不校验 gzip 尾部 CRC。
+演示和复现请运行 crawler/collect.py。那个入口每次重新请求同一 Range，
+并在 SHA-256 不一致时保留已有正式文件。
 """
 
 from __future__ import annotations
@@ -286,36 +286,9 @@ def write_outputs(raw: bytes, meta: dict) -> dict:
 
 
 def main() -> int:
-    sys.stdout.reconfigure(encoding="utf-8")
-    self_test()
-    raw, meta = fetch_range()
-    if meta.get("error"):
-        sample_dir = ROOT / "data" / "sample"
-        sample_dir.mkdir(parents=True, exist_ok=True)
-        failure = {
-            "stage": "阶段一数据源预跑",
-            "requested_at": datetime.now().astimezone().isoformat(timespec="seconds"),
-            "bucket": BUCKET,
-            "object_key": OBJECT_KEY,
-            "object_url": OBJECT_URL,
-            "range": range_header(),
-            **meta,
-        }
-        (sample_dir / "collection_log.json").write_text(
-            json.dumps(failure, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
-        print(json.dumps(failure, ensure_ascii=False, indent=2))
-        return 1
-    log = write_outputs(raw, meta)
-    print(json.dumps({key: log[key] for key in ("http_status", "content_range", "bytes_received", "sha256", "gzip_magic", "parsed_complete_json_lines", "incomplete_tail_lines", "summary")}, ensure_ascii=False, indent=2))
-    ok = (
-        log["content_range_matches_request"]
-        and log["bytes_received"] == expected_length()
-        and log["gzip_magic"]
-        and log["parsed_complete_json_lines"] > 0
-    )
-    return 0 if ok else 1
+    from collect import main as collect_main
+
+    return collect_main()
 
 
 if __name__ == "__main__":

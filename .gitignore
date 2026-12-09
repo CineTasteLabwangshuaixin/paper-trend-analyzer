@@ -18,6 +18,10 @@ __pycache__/
 .pytest_cache/
 /model/artifacts/
 
+# 前端依赖与构建结果
+node_modules/
+/frontend/dist/
+
 # 系统杂项
 Thumbs.db
 Desktop.ini

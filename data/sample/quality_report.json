@@ -1,0 +1,421 @@
+{
+  "stage": "阶段二正式采集质量检查",
+  "checked_at": "2026-12-09T10:18:55+08:00",
+  "adopted_request": {
+    "requested_at": "2026-12-07T09:16:26+08:00",
+    "object_url": "https://openalex.s3.amazonaws.com/data/jsonl/works/updated_date=2026-10-01/part_0000.gz",
+    "object_key": "data/jsonl/works/updated_date=2026-10-01/part_0000.gz",
+    "range": "bytes=0-8388607",
+    "http_status": 206,
+    "content_range": "bytes 0-8388607/583376950",
+    "bytes_received": 8388608,
+    "bin_sha256": "12c541206ae41bf2e4dae2586b480ef9ee5d89cfa130d71a1082e765a24f50a2",
+    "incomplete_tail_lines": 1,
+    "gzip_crc": "未校验。Range 前缀没有完整 gzip 尾部，不能宣称 CRC 通过。"
+  },
+  "local_files": {
+    "raw_bin": "data/raw/openalex_works_updated_date_2026-10-01_part_0000_bytes_0-8388607.bin",
+    "jsonl": "data/jsonl/openalex_works_updated_date_2026-10-01_part_0000_bytes_0-8388607.jsonl",
+    "bin_sha256_computed": "12c541206ae41bf2e4dae2586b480ef9ee5d89cfa130d71a1082e765a24f50a2",
+    "bin_sha256_matches_log": true,
+    "jsonl_sha256": "9e2ec9ee8d83955acd5bedb44534c2ea842b01e0c1b9e8f80c23c4aa10630fc0",
+    "jsonl_lines": 3822,
+    "jsonl_lines_match_log": true
+  },
+  "accepted_as_formal_collection": true,
+  "statistics": {
+    "rows": 3822,
+    "missing_id": 0,
+    "duplicate_work_ids": 0,
+    "unique_work_ids": 3822,
+    "missing_title_only": 2,
+    "missing_publication_date_only": 88,
+    "missing_title_and_date": 0,
+    "unparseable_publication_date": 0,
+    "excluded_from_valid": 90,
+    "valid_unique_works": 3732,
+    "valid_rule": "非空作品 ID、非空标题，且 publication_date 能按 YYYY-MM-DD 解析为真实日期。重复作品 ID 只保留第一条。",
+    "meets_minimum_1000": true,
+    "nonempty_unique_dois_among_identified": 3018,
+    "doi_values_shared_by_multiple_work_ids": 0,
+    "valid_works_without_doi": 716,
+    "extra_valid_works_sharing_a_doi": 0,
+    "valid_works_if_shared_doi_collapsed": 3732,
+    "doi_collapse_note": "正式条数以作品 ID 为准。非空 DOI 只作辅助；空 DOI 不合并。共享 DOI 的作品没有从 1000 条口径里删除。",
+    "publication_year_min": 1835,
+    "publication_year_max": 2026,
+    "publication_year_mismatch": 0,
+    "date_flags_among_valid": {
+      "january_first": 869,
+      "year_before_1900": 14
+    },
+    "optional_missing_among_valid": {
+      "author": {
+        "missing": 114,
+        "missing_rate": 0.0305,
+        "denominator": 3732
+      },
+      "institution": {
+        "missing": 1303,
+        "missing_rate": 0.3491,
+        "denominator": 3732
+      },
+      "abstract": {
+        "missing": 1415,
+        "missing_rate": 0.3792,
+        "denominator": 3732
+      },
+      "primary_field": {
+        "missing": 32,
+        "missing_rate": 0.0086,
+        "denominator": 3732
+      }
+    },
+    "cited_by_count_among_valid": {
+      "present": 3732
+    },
+    "referenced_works_among_valid": {
+      "empty_list": 1583,
+      "nonempty": 2149
+    },
+    "languages_among_valid": [
+      [
+        "en",
+        3193
+      ],
+      [
+        "es",
+        90
+      ],
+      [
+        "fr",
+        87
+      ],
+      [
+        "ja",
+        76
+      ],
+      [
+        "de",
+        65
+      ],
+      [
+        "pt",
+        44
+      ],
+      [
+        "id",
+        22
+      ],
+      [
+        "tr",
+        21
+      ],
+      [
+        "(empty)",
+        18
+      ],
+      [
+        "ru",
+        14
+      ],
+      [
+        "lv",
+        13
+      ],
+      [
+        "ko",
+        12
+      ],
+      [
+        "uk",
+        11
+      ],
+      [
+        "it",
+        8
+      ],
+      [
+        "ar",
+        6
+      ],
+      [
+        "zh",
+        5
+      ],
+      [
+        "hr",
+        5
+      ],
+      [
+        "no",
+        4
+      ],
+      [
+        "pl",
+        4
+      ],
+      [
+        "sv",
+        4
+      ],
+      [
+        "cs",
+        3
+      ],
+      [
+        "da",
+        3
+      ],
+      [
+        "nl",
+        3
+      ],
+      [
+        "hu",
+        3
+      ],
+      [
+        "th",
+        3
+      ],
+      [
+        "ms",
+        2
+      ],
+      [
+        "ca",
+        2
+      ],
+      [
+        "sl",
+        2
+      ],
+      [
+        "fa",
+        2
+      ],
+      [
+        "sk",
+        1
+      ],
+      [
+        "ro",
+        1
+      ],
+      [
+        "bg",
+        1
+      ],
+      [
+        "be",
+        1
+      ],
+      [
+        "ia",
+        1
+      ],
+      [
+        "he",
+        1
+      ],
+      [
+        "af",
+        1
+      ]
+    ],
+    "types_among_valid": [
+      [
+        "article",
+        3129
+      ],
+      [
+        "conference-paper",
+        167
+      ],
+      [
+        "conference-abstract",
+        73
+      ],
+      [
+        "dissertation",
+        62
+      ],
+      [
+        "preprint",
+        55
+      ],
+      [
+        "book",
+        43
+      ],
+      [
+        "other",
+        42
+      ],
+      [
+        "report",
+        41
+      ],
+      [
+        "libguides",
+        24
+      ],
+      [
+        "book-review",
+        22
+      ],
+      [
+        "review",
+        13
+      ],
+      [
+        "book-chapter",
+        12
+      ],
+      [
+        "peer-review",
+        9
+      ],
+      [
+        "editorial",
+        7
+      ],
+      [
+        "dataset",
+        7
+      ],
+      [
+        "paratext",
+        6
+      ],
+      [
+        "erratum",
+        6
+      ],
+      [
+        "letter",
+        5
+      ],
+      [
+        "supplementary-materials",
+        4
+      ],
+      [
+        "standard",
+        2
+      ],
+      [
+        "reference-entry",
+        2
+      ],
+      [
+        "retraction",
+        1
+      ]
+    ],
+    "fields_among_valid_top15": [
+      [
+        "27:Medicine",
+        670
+      ],
+      [
+        "22:Engineering",
+        460
+      ],
+      [
+        "33:Social Sciences",
+        411
+      ],
+      [
+        "31:Physics and Astronomy",
+        299
+      ],
+      [
+        "12:Arts and Humanities",
+        218
+      ],
+      [
+        "13:Biochemistry, Genetics and Molecular Biology",
+        200
+      ],
+      [
+        "25:Materials Science",
+        191
+      ],
+      [
+        "17:Computer Science",
+        170
+      ],
+      [
+        "11:Agricultural and Biological Sciences",
+        165
+      ],
+      [
+        "23:Environmental Science",
+        139
+      ],
+      [
+        "16:Chemistry",
+        131
+      ],
+      [
+        "32:Psychology",
+        84
+      ],
+      [
+        "19:Earth and Planetary Sciences",
+        81
+      ],
+      [
+        "36:Health Professions",
+        73
+      ],
+      [
+        "14:Business, Management and Accounting",
+        68
+      ]
+    ],
+    "english_six_field_candidates": 1977,
+    "english_six_field_counts": {
+      "31:Physics and Astronomy": 283,
+      "33:Social Sciences": 295,
+      "13:Biochemistry, Genetics and Molecular Biology": 189,
+      "22:Engineering": 429,
+      "27:Medicine": 602,
+      "25:Materials Science": 179
+    },
+    "english_six_field_time_split": {
+      "test_2020_onward": 408,
+      "valid_2011_2019": 390,
+      "train_before_2011": 1179
+    },
+    "shared_doi_examples": [],
+    "examples": {
+      "missing_title": [
+        "https://openalex.org/W4404174438",
+        "https://openalex.org/W3196237629"
+      ],
+      "missing_publication_date": [
+        "https://openalex.org/W7211422422",
+        "https://openalex.org/W7208856958",
+        "https://openalex.org/W7208235114",
+        "https://openalex.org/W7209193590",
+        "https://openalex.org/W7209217793",
+        "https://openalex.org/W7210077104",
+        "https://openalex.org/W7211425782",
+        "https://openalex.org/W7210621592"
+      ],
+      "year_before_1900": [
+        "https://openalex.org/W3196198777",
+        "https://openalex.org/W3215748378",
+        "https://openalex.org/W4206509162",
+        "https://openalex.org/W3048434445",
+        "https://openalex.org/W3045019495",
+        "https://openalex.org/W2014348529",
+        "https://openalex.org/W2022889602",
+        "https://openalex.org/W2011175320"
+      ]
+    }
+  }
+}
